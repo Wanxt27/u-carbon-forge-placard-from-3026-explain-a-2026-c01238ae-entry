@@ -9,7 +9,7 @@ const OUT_DIR = process.env.OUTPUT_DIR ?? "/output";
 const OUT_FILE = join(OUT_DIR, "entry.txt");
 
 const PLACARD =
-  "Rice cooker, 2026: a squat electric pot that boiled rice in a sealed steel bowl, then clicked itself to warm and held it there all afternoon, its single red light the only sign it was still working, fed daily by a household that trusted it with every meal.";
+  "Rice cooker, 2026: a squat electric pot that boiled rice in a sealed steel bowl, then clicked itself to warm and held it there all afternoon, its single red light the only sign it was still working, measured each morning with a small plastic cup that lived inside it.";
 
 function gateCheck(text: string): void {
   const chars = [...text].length;
